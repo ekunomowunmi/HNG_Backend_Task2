@@ -5,9 +5,9 @@
   "main": "dist/index.js",
   "scripts": {
     "test": "npm run start",
-    "start": "node index.js",
+    "start": "node api.js && node index.js",
     "start:dev": "nodemon",
-    "build": "rimraf ./dist && tsc",
+    "build": "node api.js && rimraf ./dist && tsc",
     "start:prod": "npm run build && node dist/index.js",
     "vercel-deploy": "vercel deploy --prod"
   },
@@ -39,6 +39,6 @@
     "typescript": "^4.8.4"
   },
   "engines": {
-    "node": "^14"
+    "node": "^16"
   }
 }
